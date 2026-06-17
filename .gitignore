@@ -1,0 +1,32 @@
+# ============================================================
+# DATA — never commit real client data
+# ============================================================
+# All Excel files are ignored by default (real cargo exports).
+# The synthetic demo is regenerated with: python generate_demo_data.py
+*.xlsx
+*.xls
+*.csv
+demo_data.xlsx
+
+# Pipeline outputs (reports, summaries, generated visualizations)
+outputs/
+*.png
+*.docx
+
+# ============================================================
+# Python
+# ============================================================
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ============================================================
+# Node
+# ============================================================
+node_modules/
+
+# ============================================================
+# OS
+# ============================================================
+.DS_Store
